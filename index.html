@@ -255,32 +255,6 @@
   .skill-row:last-child{border-bottom:none}
   .skill-row span:last-child{color:var(--accent);font-family:'IBM Plex Mono',monospace;font-size:.8rem}
 
-  /* ---------- RESUME / TIMELINE ---------- */
-  .resume-head{display:flex;align-items:baseline;gap:16px;margin-bottom:48px}
-  .timeline{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-  @media(max-width:760px){.timeline{grid-template-columns:1fr}}
-  .tl-col h3{
-    font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.1em;
-    text-transform:uppercase;color:var(--accent);margin-bottom:24px;
-  }
-  .tl-item{position:relative;padding-left:24px;padding-bottom:28px;border-left:1px solid var(--line)}
-  .tl-item:last-child{padding-bottom:0}
-  .tl-item::before{
-    content:"";position:absolute;left:-5px;top:5px;width:9px;height:9px;
-    border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg);
-  }
-  .tl-item h4{font-family:'Bricolage Grotesque',sans-serif;font-size:1.1rem;font-weight:600;margin-bottom:3px}
-  .tl-item .date{font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--faint);margin-bottom:8px}
-  .tl-item p{color:var(--muted);font-size:.92rem}
-  .tl-item .course{color:var(--faint);font-size:.82rem;margin-top:8px}
-  .resume-dl{
-    display:inline-flex;align-items:center;gap:9px;margin-top:44px;
-    font-family:'IBM Plex Mono',monospace;font-size:.82rem;letter-spacing:.03em;
-    color:var(--text);text-decoration:none;border:1px solid var(--line);
-    padding:12px 22px;border-radius:2px;transition:.2s;
-  }
-  .resume-dl:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
-
   /* ---------- FOOTER ---------- */
   footer{
     border-top:1px solid var(--line);margin-top:60px;
@@ -328,7 +302,6 @@
   <ul class="nav-links" id="navLinks">
     <li><a href="#work">Work</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#resume">Resume</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -468,45 +441,6 @@
       <p>Last summer I interned at Novartis in radioligand-therapy manufacturing, keeping 34 pieces of production equipment qualified and inspection-ready under GxP. That was the regulated, reliability side of the same instinct I bring to my own builds: make it work, then make it hold up.</p>
     </div>
   </div>
-</section>
-
-<!-- ===== RESUME ===== -->
-<section id="resume">
-  <div class="sec-head reveal">
-    <span class="sec-num">03</span>
-    <span class="sec-title">Resume</span>
-    <span class="sec-line"></span>
-  </div>
-  <div class="timeline">
-    <div class="tl-col reveal">
-      <h3>Education</h3>
-      <div class="tl-item">
-        <h4>B.S. Mechanical Engineering</h4>
-        <div class="date">Rutgers University, Honors College · Minor in Computer Science · Expected May 2028</div>
-        <p>GPA 3.7/4.0. Dean's Scholarship, Dean's Promise Scholarship, William Gawor Scholarship.</p>
-        <p class="course">Coursework: Thermodynamics, Fluid Mechanics, Heat Transfer, Mechatronics, Design of Mechanical Components, Dynamic Systems &amp; Controls.</p>
-      </div>
-      <div class="tl-item">
-        <h4>Learning Assistant — Modern Physics</h4>
-        <div class="date">Rutgers University · Completed Peer Leader Training</div>
-        <p>Guide undergraduates through problem-solving and concept explanation.</p>
-      </div>
-    </div>
-    <div class="tl-col reveal">
-      <h3>Experience</h3>
-      <div class="tl-item">
-        <h4>Manufacturing Engineering Intern — Novartis</h4>
-        <div class="date">East Hanover, NJ · May 2026 – Aug 2026 · Radioligand Therapy (GxP)</div>
-        <p>Ran equipment lifecycle management for GxP radioligand production assets in BMRAM and Kneat, keeping 34 critical pieces of equipment qualified and inspection-ready. Executed periodic-review protocols, flagged overdue actions and performance drift, and partnered with production, quality, MS&amp;T, and process engineering to resolve record discrepancies.</p>
-      </div>
-      <div class="tl-item">
-        <h4>Process Engineering Co-op — ColdTrack</h4>
-        <div class="date">Edison, NJ · Sep 2024 – May 2026</div>
-        <p>Analyzed large-scale operational datasets in MATLAB, Python, and Excel to find failure trends and root causes of yield loss. Applied Lean Six Sigma to clear bottlenecks, and built a data-driven cartonization model that cut packaging and logistics waste ~15% (~$9M annual savings).</p>
-      </div>
-    </div>
-  </div>
-  <a href="Damian_Szczykutowicz_Resume.pdf" class="resume-dl" download>↓ Download resume (PDF)</a>
 </section>
 
 <!-- ===== FOOTER ===== -->
